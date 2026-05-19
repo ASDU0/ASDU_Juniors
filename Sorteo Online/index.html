@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorteo Online</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+ 
+    <header>
+      <div class="header-brand">
+        <img src="imagen.png" alt="Logo Sorteo Online" class="logo" />
+        <h1>Sorteo Online</h1>
+      </div>
+      <nav aria-label="Modos de sorteo">
+        <ul>
+          <li><a href="#ruleta">🎡 Ruleta</a></li>
+          <li><a href="#pesca">🎣 Pesca</a></li>
+          <li><a href="#dado">🎲 Dado</a></li>
+          <li><a href="#moneda">🪙 Moneda</a></li>
+          <li><a href="#tragamonedas">🎰 Tragamonedas</a></li>
+        </ul>
+      </nav>
+    </header>
+ 
+    <main>
+      <section class="sorteo-form" aria-labelledby="form-titulo">
+        <h2 id="form-titulo">Configurar Sorteo</h2>
+        <form id="formulario-sorteo" novalidate>
+ 
+          <div class="campo">
+            <label for="participantes">Participantes</label>
+            <input
+              type="text"
+              id="participantes"
+              name="participantes"
+              placeholder="Ej: Ana, Juan, María..."
+              autocomplete="off"
+              required
+            />
+            <small>Separados por coma o uno por línea</small>
+          </div>
+ 
+          <div class="campo">
+            <label for="nro-premios">Número de Premios</label>
+            <input
+              type="number"
+              id="nro-premios"
+              name="nro-premios"
+              placeholder="Ej: 3"
+              min="1"
+              required
+            />
+          </div>
+ 
+          <button type="submit" class="btn-sortear">
+             SORTEAR
+          </button>
+ 
+        </form>
+      </section>
+ 
+      <section class="resultados" aria-live="polite" aria-labelledby="resultados-titulo">
+        <h2 id="resultados-titulo">Resultados</h2>
+        <div id="lista-resultados" class="lista-resultados">
+          <p class="placeholder-resultado">Los ganadores aparecerán aquí</p>
+        </div>
+      </section>
+    </main>
+ 
+    <footer>
+      <p>&copy; 2026 ASDU &mdash; Todos los derechos reservados</p>
+    </footer>
+ 
+  </body>
+</html>
