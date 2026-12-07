@@ -56,6 +56,7 @@ Califica del 1 al 5 según los criterios establecidos.
 | Aracely | 0/5 | 0/5 | 0.0 |
 | Hugo | 0/5 | 0/5 | 0.0 |
 | Milagros | 0/5 | 0/5 | 0.0 |
+| Saul | 0/5 | 0/5 | 0.0 |
 
 ---
 
